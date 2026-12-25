@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>全港似顏繪大賽 2027 | Hong Kong Caricature Competition 2027</title>
+  <meta name="description" content="全港似顏繪大賽 2027 — 免費參賽、只限傳統手繪媒介、必須遞交實體作品及參考相片。2027年3月擬議舉行！">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-lang="zh">
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-stamp" aria-hidden="true">繪</span>
+        <span class="brand-text">
+          <strong data-i18n="brandTitle">全港似顏繪大賽</strong>
+          <small data-i18n="brandSub">HK CARICATURE 2027</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about" data-i18n="navAbout">簡介</a>
+        <a href="#prizes" data-i18n="navPrizes">組別獎項</a>
+        <a href="#rules" data-i18n="navRules">參賽規則</a>
+        <a href="#timeline" data-i18n="navTimeline">日程</a>
+        <a href="#sponsors" data-i18n="navSponsors">贊助商</a>
+        <a href="#contact" data-i18n="navContact">聯絡</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language">
+          <span class="lang-pill active" data-lang-btn="zh">中</span>
+          <span class="lang-pill" data-lang-btn="en">EN</span>
+        </button>
+        <a href="#entry-slip" class="btn btn-sm btn-primary" data-i18n="navSlipBtn">遞交標籤</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badges">
+            <span class="badge badge-yellow" data-i18n="heroBadgeDate">2027年3月（擬議）</span>
+            <span class="badge badge-red" data-i18n="heroBadgeFree">免費參賽</span>
+            <span class="badge badge-teal" data-i18n="heroBadgeMedium">只限傳統手繪</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-title-main" data-i18n="heroTitleMain">全港似顏繪大賽</span>
+            <span class="hero-title-year">2027</span>
+          </h1>
+
+          <p class="hero-sub-en" data-i18n="heroSubtitleTag">Hong Kong Caricature Competition — Ink, Paper & Pure Likeness</p>
+
+          <p class="hero-lead" data-i18n="heroLead">
+            捉住神韻，放大幽默！無數碼、無濾鏡、無 AI，只憑一枝筆、一張紙、一張參考相片，用最真實的紙筆溫度畫出全港最神似、最爆笑的臉孔。
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#entry-slip" class="btn btn-lg btn-primary" data-i18n="heroCtaPrimary">產生實體遞交標籤 →</a>
+            <a href="#prizes" class="btn btn-lg btn-secondary" data-i18n="heroCtaSecondary">查看組別與獎項</a>
+          </div>
+
+          <div class="hero-meta-notes">
+            <span class="hand-note" data-i18n="heroNote1">★ 必附參考相片</span>
+            <span class="hand-note" data-i18n="heroNote2">★ 謝絕數碼／AI 作品</span>
+            <span class="hand-note" data-i18n="heroNote3">★ 歡迎新贊助商加盟</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="poster-frame">
+            <span class="tape tape-tl" aria-hidden="true"></span>
+            <span class="tape tape-tr" aria-hidden="true"></span>
+            <img src="assets/hero-caricature.jpg" alt="Hand-drawn Hong Kong caricature portraits with ink pen, markers, and watercolor brushes" class="hero-img">
+            <div class="stamp-circle" aria-hidden="true">
+              <span>100%</span>
+              <strong>HAND</strong>
+              <strong>DRAWN</strong>
+            </div>
+            <div class="poster-caption">
+              <span data-i18n="posterCaption">傳統墨水 × 馬克筆 × 誇張肖像</span>
+              <span class="caption-year">EST. 2027</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ticker Marquee -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>FREE ENTRY 免費參賽</span>
+          <span>★</span>
+          <span>MARCH 2027 2027年3月</span>
+          <span>★</span>
+          <span>PHYSICAL COPIES ONLY 只收實體原稿</span>
+          <span>★</span>
+          <span>ATTACH SUBJECT PHOTO 必附參考相片</span>
+          <span>★</span>
+          <span>NO DIGITAL / NO AI 謝絕數碼作品</span>
+          <span>★</span>
+          <span>FREE ENTRY 免費參賽</span>
+          <span>★</span>
+          <span>MARCH 2027 2027年3月</span>
+          <span>★</span>
+          <span>PHYSICAL COPIES ONLY 只收實體原稿</span>
+          <span>★</span>
+          <span>ATTACH SUBJECT PHOTO 必附參考相片</span>
+          <span>★</span>
+          <span>NO DIGITAL / NO AI 謝絕數碼作品</span>
+          <span>★</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / 3 Core Pillars -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="aboutEyebrow">賽事理念 · THE CONCEPT</span>
+          <h2 class="section-title" data-i18n="aboutTitle">回歸紙筆，向真實的街頭肖像藝術致敬</h2>
+          <p class="section-desc" data-i18n="aboutDesc">
+            似顏繪（Caricature）不只是把人畫像，更是用雙眼發掘一個人的靈魂、性格與可愛之處。本賽事（企劃提案版本）旨於匯聚香港不同年齡層的繪畫好手，在一場零門檻、純手工的藝術派對中切磋交流。
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="card pillar-card card-yellow">
+            <span class="pillar-num">01</span>
+            <h3 data-i18n="pillar1Title">完全免費參賽</h3>
+            <p data-i18n="pillar1Body">不設任何報名費。無論你是剛拿起木顏色的小朋友、中學生，還是熱愛畫人像的插畫師與上班族，都可以免費參加。每人最多可提交 2 份作品。</p>
+            <span class="card-stamp" data-i18n="pillar1Stamp">HK$0 ENTRY FEE</span>
+          </article>
+
+          <article class="card pillar-card card-red">
+            <span class="pillar-num">02</span>
+            <h3 data-i18n="pillar2Title">實體原稿 ＋ 參考相片</h3>
+            <p data-i18n="pillar2Body">不接受電郵圖檔！所有參賽者必須郵寄或親身遞交實體原稿，並附上一張繪畫對象的清晰印出相片，讓評審同場對比相似度與誇張巧思。</p>
+            <span class="card-stamp" data-i18n="pillar2Stamp">ORIGINAL + PHOTO</span>
+          </article>
+
+          <article class="card pillar-card card-teal">
+            <span class="pillar-num">03</span>
+            <h3 data-i18n="pillar3Title">100% 傳統手繪媒介</h3>
+            <p data-i18n="pillar3Body">鉛筆、炭筆、針筆、毛筆、馬克筆、木顏色、水彩、粉彩全部歡迎！嚴格謝絕數碼繪圖、平板列印、修圖或 AI 生成圖像，還原最純粹的紙張質感。</p>
+            <span class="card-stamp" data-i18n="pillar3Stamp">NO DIGITAL · NO AI</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Groups & Prizes -->
+    <section class="section section-alt" id="prizes">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="prizesEyebrow">分組競賽 · GROUPS & PRIZES</span>
+          <h2 class="section-title" data-i18n="prizesTitle">四大組別與擬議豐富獎品</h2>
+          <p class="section-desc" data-i18n="prizesDesc">
+            按年齡分設三個主組別及跨組別特別賞，各設不同獎項與贊助禮品。以下獎項內容及金額為擬議方案，最終將視乎贊助情況公佈。
+          </p>
+        </div>
+
+        <div class="tabs-bar" role="tablist" aria-label="Competition groups">
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="open">
+            <strong data-i18n="tabOpen">公開組 Open</strong>
+            <span data-i18n="tabOpenAge">18歲或以上</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="youth">
+            <strong data-i18n="tabYouth">青少年組 Youth</strong>
+            <span data-i18n="tabYouthAge">13–17 歲</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="junior">
+            <strong data-i18n="tabJunior">兒童組 Junior</strong>
+            <span data-i18n="tabJuniorAge">6–12 歲</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="special">
+            <strong data-i18n="tabSpecial">特別賞 Special</strong>
+            <span data-i18n="tabSpecialAge">跨組別競逐</span>
+          </button>
+        </div>
+
+        <div class="tab-panels" id="prizePanels">
+          <!-- Open Group -->
+          <div class="tab-panel active" data-panel="open" role="tabpanel">
+            <div class="prize-grid">
+              <div class="card prize-card prize-gold">
+                <span class="prize-ribbon" data-i18n="rankChampion">冠軍 · 1名</span>
+                <h3 data-i18n="open1Title">全場公開組總冠軍</h3>
+                <div class="prize-amount" data-i18n="open1Amount">HK$3,000 + 獎盃</div>
+                <ul class="prize-list" data-i18n-list="open1List">
+                  <li>Hong Kong Caricature 訂製獎盃及專業證書</li>
+                  <li>Big Daddy Fried Chicken 禮券（HK$800）</li>
+                  <li>Zombie Comic Books 限量珍藏簽名漫畫套裝</li>
+                  <li>專業傳統手繪畫材禮盒（擬議）</li>
+                </ul>
+              </div>
+
+              <div class="card prize-card prize-silver">
+                <span class="prize-ribbon" data-i18n="rankRunnerUp">亞軍 · 1名</span>
+                <h3 data-i18n="open2Title">公開組亞軍</h3>
+                <div class="prize-amount" data-i18n="open2Amount">HK$1,500 + 獎牌</div>
+                <ul class="prize-list" data-i18n-list="open2List">
+                  <li>紀念獎牌及獲獎證書</li>
+                  <li>Big Daddy Fried Chicken 禮券（HK$500）</li>
+                  <li>Zombie Comic Books 精選漫畫套裝</li>
+                  <li>精選馬克筆或水彩畫具包</li>
+                </ul>
+              </div>
+
+              <div class="card prize-card prize-bronze">
+                <span class="prize-ribbon" data-i18n="rankThird">季軍 · 1名</span>
+                <h3 data-i18n="open3Title">公開組季軍</h3>
+                <div class="prize-amount" data-i18n="open3Amount">HK$800 + 獎牌</div>
+                <ul class="prize-list" data-i18n-list="open3List">
+                  <li>紀念獎牌及獲獎證書</li>
+                  <li>Big Daddy Fried Chicken 禮券（HK$300）</li>
+                  <li>Zombie Comic Books 精選漫畫書冊</li>
+                </ul>
+              </div>
+
+              <div class="card prize-card prize-merit">
+                <span class="prize-ribbon" data-i18n="rankMerit">優異獎 · 5名</span>
+                <h3 data-i18n="open4Title">公開組優異獎</h3>
+                <div class="prize-amount" data-i18n="open4Amount">獎狀 + 紀念禮品</div>
+                <ul class="prize-list" data-i18n-list="open4List">
+                  <li>大會優異證書</li>
+                  <li>贊助商紀念券及限量徽章（擬議）</li>
+                  <li>入圍作品公開展覽展出</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Youth Group -->
+          <div class="tab-panel" data-panel="youth" role="tabpanel">
+            <div class="prize-grid">
+              <div class="card prize-card prize-gold">
+                <span class="prize-ribbon" data-i18n="rankChampion">冠軍 · 1名</span>
+                <h3 data-i18n="youth1Title">青少年組冠軍</h3>
+                <div class="prize-amount" data-i18n="youth1Amount">HK$1,500 + 獎盃</div>
+                <ul class="prize-list" data-i18n-list="youth1List">
+                  <li>Hong Kong Caricature 訂製獎盃及證書</li>
+                  <li>Big Daddy Fried Chicken 禮券（HK$600）</li>
+                  <li>Zombie Comic Books 珍藏漫畫套裝</li>
+                  <li>高階酒精馬克筆套裝（擬議）</li>
+                </ul>
+              </div>
+
+              <div class="card prize-card prize-silver">
+                <span class="prize-ribbon" data-i18n="rankRunnerUp">亞軍 · 1名</span>
+                <h3 data-i18n="youth2Title">青少年組亞軍</h3>
+                <div class="prize-amount" data-i18n="youth2Amount">HK$800 + 獎牌</div>
+                <ul class="prize-list" data-i18n-list="youth2List">
+                  <li>紀念獎牌及獲獎證書</li>
+                  <li>Big Daddy Fried Chicken 禮券（HK$400）</li>
+                  <li>Zombie Comic Books 精選漫畫</li>
+                </ul>
+              </div>
+
+              <div class="card prize-card prize-bronze">
+                <span class="prize-ribbon" data-i18n="rankThird">季軍 · 1名</span>
+                <h3 data-i18n="youth3Title">青少年組季軍</h3>
+                <div class="prize-amount" data-i18n="youth3Amount">HK$500 + 獎牌</div>
+                <ul class="prize-list" data-i18n-list="youth3List">
+                  <li>紀念獎牌及獲獎證書</li>
+                  <li>Big Daddy Fried Chicken 禮券（HK$200）</li>
+                  <li>Zombie Comic Books 精選漫畫</li>
+                </ul>
+              </div>
+
+              <div class="card prize-card prize-merit">
+                <span class="prize-ribbon" data-i18n="rankMerit">優異獎 · 5名</span>
+                <h3 data-i18n="youth4Title">青少年組優異獎</h3>
+                <div class="prize-amount" data-i18n="youth4Amount">獎狀 + 畫具禮品</div>
+                <ul class="prize-list" data-i18n-list="youth4List">
+                  <li>大會優異證書</li>
+                  <li>精選素描本及針筆小禮包</li>
+                  <li>入圍作品公開展覽展出</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Junior Group -->
+          <div class="tab-panel" data-panel="junior" role="tabpanel">
+            <div class="prize-grid">
+              <div class="card prize-card prize-gold">
+                <span class="prize-ribbon" data-i18n="rankChampion">冠軍 · 1名</span>
+                <h3 data-i18n="junior1Title">兒童組冠軍</h3>
+                <div class="prize-amount" data-i18n="junior1Amount">獎盃 + 豪華禮品包</div>
+                <ul class="prize-list" data-i18n-list="junior1List">
+                  <li>Hong Kong Caricature 訂製獎盃及證書</li>
+                  <li>Big Daddy Fried Chicken 家庭餐券（HK$500）</li>
+                  <li>Zombie Comic Books 適合青少年精選漫畫</li>
+                  <li>專業兒童繪畫工具禮盒（擬議）</li>
+                </ul>
+              </div>
+
+              <div class="card prize-card prize-silver">
+                <span class="prize-ribbon" data-i18n="rankRunnerUp">亞軍 · 1名</span>
+                <h3 data-i18n="junior2Title">兒童組亞軍</h3>
+                <div class="prize-amount" data-i18n="junior2Amount">獎牌 + 餐券禮品</div>
+                <ul class="prize-list" data-i18n-list="junior2List">
+                  <li>紀念獎牌及獲獎證書</li>
+                  <li>Big Daddy Fried Chicken 餐券（HK$300）</li>
+                  <li>木顏色／水彩套裝及漫畫讀物</li>
+                </ul>
+              </div>
+
+              <div class="card prize-card prize-bronze">
+                <span class="prize-ribbon" data-i18n="rankThird">季軍 · 1名</span>
+                <h3 data-i18n="junior3Title">兒童組季軍</h3>
+                <div class="prize-amount" data-i18n="junior3Amount">獎牌 + 精選禮物</div>
+                <ul class="prize-list" data-i18n-list="junior3List">
+                  <li>紀念獎牌及獲獎證書</li>
+                  <li>Big Daddy Fried Chicken 餐券（HK$200）</li>
+                  <li>趣味畫具小套裝</li>
+                </ul>
+              </div>
+
+              <div class="card prize-card prize-merit">
+                <span class="prize-ribbon" data-i18n="rankMerit">優異獎 · 5名</span>
+                <h3 data-i18n="junior4Title">兒童組優異獎</h3>
+                <div class="prize-amount" data-i18n="junior4Amount">獎狀 + 貼紙禮品</div>
+                <ul class="prize-list" data-i18n-list="junior4List">
+                  <li>大會優異證書</li>
+                  <li>限定似顏繪貼紙及紀念品</li>
+                  <li>入圍作品公開展覽展出</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Special Awards -->
+          <div class="tab-panel" data-panel="special" role="tabpanel">
+            <div class="prize-grid">
+              <div class="card prize-card prize-special-red">
+                <span class="prize-ribbon" data-i18n="spBadge1">特別賞</span>
+                <h3 data-i18n="sp1Title">最爆笑誇張大獎</h3>
+                <div class="prize-amount" data-i18n="sp1Amount">獎盃 + 神秘大禮</div>
+                <p class="prize-note" data-i18n="sp1Desc">頒予最能令人一眼捧腹大笑、誇張比例大膽而傳神的作品，不限年齡組別。</p>
+              </div>
+
+              <div class="card prize-card prize-special-teal">
+                <span class="prize-ribbon" data-i18n="spBadge2">特別賞</span>
+                <h3 data-i18n="sp2Title">最神似傳神大獎</h3>
+                <div class="prize-amount" data-i18n="sp2Amount">HKC 獎狀 + 畫材</div>
+                <p class="prize-note" data-i18n="sp2Desc">對比附帶的參考相片，表揚觀察力最細膩、捕捉靈魂最精準的作品。</p>
+              </div>
+
+              <div class="card prize-card prize-special-yellow">
+                <span class="prize-ribbon">BIG DADDY</span>
+                <h3 data-i18n="sp3Title">Big Daddy 最惹味大獎</h3>
+                <div class="prize-amount" data-i18n="sp3Amount">炸雞派對禮券</div>
+                <p class="prize-note" data-i18n="sp3Desc">由 Big Daddy Fried Chicken 贊助團隊親選最具活力、最「夠味」的現場驚喜之作！</p>
+              </div>
+
+              <div class="card prize-card prize-special-ink">
+                <span class="prize-ribbon">ZOMBIE COMICS</span>
+                <h3 data-i18n="sp4Title">Zombie 狂人風格大獎</h3>
+                <div class="prize-amount" data-i18n="sp4Amount">限量漫畫禮盒</div>
+                <p class="prize-note" data-i18n="sp4Desc">頒予線條張力最強、黑色幽默或美漫街頭氣場爆棚的個性似顏繪作品。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="disclaimer-note" data-i18n="prizeDisclaimer">
+          ※ 註：以上現金獎金額與禮品配置為建議方案（Proposal），將隨新贊助商加盟而進一步加碼，詳情將於正式簡章公佈。
+        </p>
+      </div>
+    </section>
+
+    <!-- Rules & Physical Submission Guide -->
+    <section class="section" id="rules">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="rulesEyebrow">參賽須知 · RULES & GUIDELINES</span>
+          <h2 class="section-title" data-i18n="rulesTitle">如何準備你的實體參賽作品？</h2>
+          <p class="section-desc" data-i18n="rulesDesc">
+            為了維護比賽的純粹與公平，請務必確認你的作品符合以下四項核心要求。
+          </p>
+        </div>
+
+        <div class="rules-layout">
+          <div class="rules-art">
+            <div class="poster-frame rules-frame">
+              <img src="assets/physical-entry.jpg" alt="Flat-lay illustration of a hand-drawn caricature, printed reference photo, kraft envelope, pencils, markers, and watercolor tin" class="rules-img">
+              <div class="rules-art-caption" data-i18n="rulesArtCaption">
+                範例：實體原稿 ＋ 萬字夾附上清晰參考相片 ＋ 報名標籤 → 放進硬卡紙信封寄出！
+              </div>
+            </div>
+          </div>
+
+          <div class="rules-content">
+            <div class="card rule-box rule-yes">
+              <h3 data-i18n="ruleYesTitle">✓ 必須符合 / 歡迎使用</h3>
+              <ul data-i18n-list="ruleYesList">
+                <li><strong>傳統手繪媒介：</strong>鉛筆、木顏色、針筆、墨水毛筆、酒精馬克筆、水彩、水粉、粉彩、炭筆等。</li>
+                <li><strong>遞交實體原稿：</strong>建議尺寸 A4（210 × 297 mm）或 A3（297 × 420 mm），無須裝裱，建議以硬卡紙保護避免摺皺。</li>
+                <li><strong>附帶對象相片：</strong>必須附上一張清晰的實體沖印／打印參考相片（如 4R 大小），以萬字夾輕夾於作品旁（切勿直接用膠水貼死）。</li>
+                <li><strong>免費報名：</strong>每人最多提交 2 份作品，每份須獨立附上相片及遞交標籤。</li>
+              </ul>
+            </div>
+
+            <div class="card rule-box rule-no">
+              <h3 data-i18n="ruleNoTitle">✕ 嚴格禁止 / 不予受理</h3>
+              <ul data-i18n-list="ruleNoList">
+                <li><strong>數碼繪圖作品：</strong>謝絕 Procreate、Photoshop、Clip Studio 等任何平板或電腦繪製作品（包括打印出來）。</li>
+                <li><strong>AI 生成或修圖：</strong>嚴禁使用 AI 工具生成、描圖軟體轉繪或數碼後製調色。</li>
+                <li><strong>只交電子檔：</strong>僅以電郵、WhatsApp 或社交媒體傳送相片者恕不受理。</li>
+                <li><strong>缺少參考相片：</strong>未附帶繪畫對象相片的作品將無法評審「神似度」，或被取消資格。</li>
+              </ul>
+            </div>
+
+            <!-- Judging Criteria -->
+            <div class="card criteria-card">
+              <h3 data-i18n="criteriaTitle">評分準則 Judging Criteria</h3>
+              <div class="criteria-row">
+                <div class="criteria-label">
+                  <span data-i18n="crit1">神似度 Likeness（對比相片）</span>
+                  <strong>35%</strong>
+                </div>
+                <div class="criteria-bar"><span style="width: 35%; background: var(--red);"></span></div>
+              </div>
+              <div class="criteria-row">
+                <div class="criteria-label">
+                  <span data-i18n="crit2">誇張與幽默感 Exaggeration & Humor</span>
+                  <strong>30%</strong>
+                </div>
+                <div class="criteria-bar"><span style="width: 30%; background: var(--yellow);"></span></div>
+              </div>
+              <div class="criteria-row">
+                <div class="criteria-label">
+                  <span data-i18n="crit3">傳統手繪技巧 Craft & Medium</span>
+                  <strong>25%</strong>
+                </div>
+                <div class="criteria-bar"><span style="width: 25%; background: var(--teal);"></span></div>
+              </div>
+              <div class="criteria-row">
+                <div class="criteria-label">
+                  <span data-i18n="crit4">整體創意與張力 Originality</span>
+                  <strong>10%</strong>
+                </div>
+                <div class="criteria-bar"><span style="width: 10%; background: var(--ink);"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proposed March 2027 Timeline -->
+    <section class="section section-alt" id="timeline">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="timeEyebrow">擬議日程 · PROPOSED SCHEDULE</span>
+          <h2 class="section-title" data-i18n="timeTitle">2027年 3月賽事時間表</h2>
+          <p class="section-desc" data-i18n="timeDesc">
+            所有日期及收件地點均為暫定企劃，落實後將於本網站及聯絡電郵公佈。
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item">
+            <span class="timeline-dot dot-yellow"></span>
+            <div class="card timeline-card">
+              <span class="timeline-date" data-i18n="t1Date">2027年1月中</span>
+              <h3 data-i18n="t1Title">正式啟動徵件</h3>
+              <p data-i18n="t1Desc">公佈實體收件點（香港／九龍／新界合作點）及郵寄地址，正式接受投稿。</p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <span class="timeline-dot dot-teal"></span>
+            <div class="card timeline-card">
+              <span class="timeline-date" data-i18n="t2Date">2027年3月1日</span>
+              <h3 data-i18n="t2Title">最後兩星期衝刺</h3>
+              <p data-i18n="t2Desc">公開最後贊助商名單及最終獎品清單，提醒參賽者準備參考相片與硬卡紙寄送。</p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <span class="timeline-dot dot-red"></span>
+            <div class="card timeline-card">
+              <span class="timeline-date" data-i18n="t3Date">2027年3月15日</span>
+              <h3 data-i18n="t3Title">實體截稿日期</h3>
+              <p data-i18n="t3Desc">郵寄作品以郵戳日期為準；親身遞交請於指定收件點營業時間內完成。</p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <span class="timeline-dot dot-ink"></span>
+            <div class="card timeline-card">
+              <span class="timeline-date" data-i18n="t4Date">2027年3月20日</span>
+              <h3 data-i18n="t4Title">評審日</h3>
+              <p data-i18n="t4Desc">評審團將所有原稿與附帶相片並列評選，選出各組得獎者及特別賞。</p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <span class="timeline-dot dot-yellow"></span>
+            <div class="card timeline-card">
+              <span class="timeline-date" data-i18n="t5Date">2027年3月27–28日</span>
+              <h3 data-i18n="t5Title">入圍展覽及頒獎典禮</h3>
+              <p data-i18n="t5Desc">舉辦現場似顏繪交流展覽、頒獎禮及贊助商互動攤位（地點待定）。</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Printable Physical Entry Slip Generator -->
+    <section class="section" id="entry-slip">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="slipEyebrow">實用工具 · PRINTABLE ENTRY SLIP</span>
+          <h2 class="section-title" data-i18n="slipTitle">一鍵產生實體遞交標籤</h2>
+          <p class="section-desc" data-i18n="slipDesc">
+            由於只接收實體原稿，我們為你準備了免費的報名標籤產生器。填妥後直接列印剪下，與原稿及參考相片一併寄出！資料只於你的瀏覽器本機處理，不會上傳至任何伺服器。
+          </p>
+        </div>
+
+        <div class="slip-builder">
+          <form class="card slip-form" id="slipForm">
+            <div class="form-row">
+              <div class="field">
+                <label for="entrantName" data-i18n="fName">參賽者姓名 *</label>
+                <input type="text" id="entrantName" required placeholder="例如：陳大文 Chan Tai Man">
+              </div>
+              <div class="field">
+                <label for="entrantGroup" data-i18n="fGroup">參賽組別 *</label>
+                <select id="entrantGroup" required>
+                  <option value="Open" data-i18n="optOpen">公開組 Open (18+)</option>
+                  <option value="Youth" data-i18n="optYouth">青少年組 Youth (13–17)</option>
+                  <option value="Junior" data-i18n="optJunior">兒童組 Junior (6–12)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="entrantEmail" data-i18n="fEmail">聯絡電郵 *</label>
+                <input type="email" id="entrantEmail" required placeholder="you@example.com">
+              </div>
+              <div class="field">
+                <label for="entrantPhone" data-i18n="fPhone">聯絡電話（選填）</label>
+                <input type="tel" id="entrantPhone" placeholder="+852 9123 4567">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="artworkTitle" data-i18n="fTitle">作品名稱 *</label>
+                <input type="text" id="artworkTitle" required placeholder="例如：茶餐廳老闆的一秒">
+              </div>
+              <div class="field">
+                <label for="artworkMedium" data-i18n="fMedium">使用之傳統媒介 *</label>
+                <input type="text" id="artworkMedium" required placeholder="例如：針筆、酒精馬克筆、水彩">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="subjectDesc" data-i18n="fSubject">繪畫對象簡介（例如：家人／朋友／自畫像／演員）</label>
+              <input type="text" id="subjectDesc" placeholder="例如：我爸爸飲奶茶個表情">
+            </div>
+
+            <div class="check-group">
+              <label class="check-item">
+                <input type="checkbox" id="chkTraditional" required>
+                <span data-i18n="chk1">我確認作品為 100% 傳統手繪原稿，絕無數碼繪圖或 AI 成分。</span>
+              </label>
+              <label class="check-item">
+                <input type="checkbox" id="chkPhoto" required>
+                <span data-i18n="chk2">我已準備清晰的繪畫對象參考相片，並會隨原稿一併遞交。</span>
+              </label>
+              <label class="check-item">
+                <input type="checkbox" id="chkReturn">
+                <span data-i18n="chk3">我希望於展覽後取回原稿（自備回郵或親身領取）。</span>
+              </label>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" data-i18n="btnGenerate">更新遞交標籤預覽</button>
+              <button type="button" class="btn btn-secondary" id="printSlipBtn" data-i18n="btnPrint">列印標籤 Print</button>
+            </div>
+          </form>
+
+          <!-- Printable Preview Card -->
+          <div class="slip-preview-wrap">
+            <div class="slip-paper" id="printableSlip">
+              <div class="slip-scissors" aria-hidden="true">✂ <span data-i18n="slipCut">沿虛線剪下，放進作品信封內</span></div>
+              <div class="slip-header">
+                <div>
+                  <strong data-i18n="slipOrg">全港似顏繪大賽 2027</strong>
+                  <small>HK CARICATURE COMPETITION · MARCH 2027</small>
+                </div>
+                <span class="slip-ref" id="slipRef">HKC-2027-DRAFT</span>
+              </div>
+
+              <dl class="slip-fields">
+                <div>
+                  <dt data-i18n="pName">參賽者姓名 / Name</dt>
+                  <dd id="pvName">＿＿＿＿＿＿＿＿＿</dd>
+                </div>
+                <div>
+                  <dt data-i18n="pGroup">組別 / Group</dt>
+                  <dd id="pvGroup">公開組 Open (18+)</dd>
+                </div>
+                <div>
+                  <dt data-i18n="pEmail">電郵 / Email</dt>
+                  <dd id="pvEmail">＿＿＿＿＿＿＿＿＿</dd>
+                </div>
+                <div>
+                  <dt data-i18n="pPhone">電話 / Phone</dt>
+                  <dd id="pvPhone">—</dd>
+                </div>
+                <div class="span-2">
+                  <dt data-i18n="pTitle">作品名稱 / Artwork Title</dt>
+                  <dd id="pvTitle">＿＿＿＿＿＿＿＿＿</dd>
+                </div>
+                <div>
+                  <dt data-i18n="pMedium">手繪媒介 / Medium</dt>
+                  <dd id="pvMedium">＿＿＿＿＿＿＿＿＿</dd>
+                </div>
+                <div>
+                  <dt data-i18n="pSubject">繪畫對象 / Subject</dt>
+                  <dd id="pvSubject">—</dd>
+                </div>
+              </dl>
+
+              <div class="slip-checks">
+                <span id="pvChkTrad">☐ 100% 傳統手繪原稿</span>
+                <span id="pvChkPhoto">☐ 已附清晰參考相片</span>
+                <span id="pvChkReturn">☐ 展後取回原稿</span>
+              </div>
+
+              <div class="slip-footer">
+                <span data-i18n="slipFooterFee">費用：免費 Free Entry</span>
+                <span>Enquiries: truckdriver@gmail.com</span>
+              </div>
+            </div>
+            <p class="slip-hint" data-i18n="slipHint">提示：收件地址公佈後，可一併寫於信封面。查詢請電郵 truckdriver@gmail.com。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sponsors Section -->
+    <section class="section section-alt" id="sponsors">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="sponEyebrow">獎品贊助 · PRIZE SPONSORS</span>
+          <h2 class="section-title" data-i18n="sponTitle">多謝本地單位鼎力支持！</h2>
+          <p class="section-desc" data-i18n="sponDesc">
+            這場免費的純手繪派對得以成事，全賴各位贊助商的支持。我們亦熱烈歡迎更多品牌、小店、畫室與出版單位加入！
+          </p>
+        </div>
+
+        <div class="sponsors-grid">
+          <article class="card sponsor-card sp-hkc">
+            <div class="sponsor-emblem">HKC</div>
+            <h3>Hong Kong Caricature</h3>
+            <span class="sponsor-tag" data-i18n="sponRole1">專業似顏繪推廣 · 獎盃及評審支持</span>
+            <p data-i18n="sponDesc1">致力於香港推廣似顏繪文化，支持現場示範、專業評審及冠軍獎盃贊助。</p>
+          </article>
+
+          <article class="card sponsor-card sp-bdfc">
+            <div class="sponsor-emblem">BDFC</div>
+            <h3>Big Daddy Fried Chicken</h3>
+            <span class="sponsor-tag" data-i18n="sponRole2">餐飲美食贊助 · 各組禮券及特別獎</span>
+            <p data-i18n="sponDesc2">惹味炸雞力撐香港創意人！贊助各組別餐飲禮券及「最惹味大獎」。</p>
+          </article>
+
+          <article class="card sponsor-card sp-zcb">
+            <div class="sponsor-emblem">ZCB</div>
+            <h3>Zombie Comic Books</h3>
+            <span class="sponsor-tag" data-i18n="sponRole3">漫畫書店贊助 · 珍藏套裝及特別獎</span>
+            <p data-i18n="sponDesc3">熱愛漫畫與手繪張力的同路人！贊助限量漫畫套裝及「狂人風格大獎」。</p>
+          </article>
+
+          <article class="card sponsor-card sp-open">
+            <div class="sponsor-emblem emblem-plus">+</div>
+            <h3 data-i18n="sponNewTitle">歡迎新贊助商加盟！</h3>
+            <span class="sponsor-tag" data-i18n="sponRoleNew">New Sponsors Welcomed</span>
+            <p data-i18n="sponDescNew">不論是畫具、餐券、場地、現金獎或限量周邊，我們非常歡迎任何形式的支持與合作，讓今屆大賽更豐富！</p>
+            <a href="mailto:truckdriver@gmail.com?subject=Sponsor%20Inquiry%20-%20HK%20Caricature%20Competition%202027" class="btn btn-sm btn-primary" data-i18n="sponNewBtn">聯絡成為贊助商</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="faqEyebrow">常見問題 · FAQ</span>
+          <h2 class="section-title" data-i18n="faqTitle">參賽前你可能想問</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="card faq-item" open>
+            <summary data-i18n="q1">真的完全免費嗎？有沒有隱藏費用？</summary>
+            <p data-i18n="a1">是的，報名完全免費！你只需要負擔自己購買畫材、沖印參考相片，以及郵寄實體原稿的郵費（或選擇於指定收件點親身免費遞交）。</p>
+          </details>
+
+          <details class="card faq-item">
+            <summary data-i18n="q2">我可以用 iPad 畫好再打印出來當實體稿嗎？</summary>
+            <p data-i18n="a2">不可以。比賽只接受 100% 傳統手繪原稿，包括鉛筆、墨水、馬克筆、水彩、木顏色等媒介。任何數碼繪製、數碼上色、打印輸出或 AI 生成圖像均不獲接受。</p>
+          </details>
+
+          <details class="card faq-item">
+            <summary data-i18n="q3">一定要附上畫中人的相片嗎？可以用手機顯示嗎？</summary>
+            <p data-i18n="a3">必須附上實體相片。評審需要將你的原稿與對象的相片並列比較「神似度」及誇張處理，因此請將清晰相片印出（建議 4R 尺寸，普通彩色打印亦可），用萬字夾隨原稿附上。</p>
+          </details>
+
+          <details class="card faq-item">
+            <summary data-i18n="q4">應該畫什麼人？可以畫明星或自己嗎？</summary>
+            <p data-i18n="a4">自由發揮！可以畫家人、朋友、同事、自畫像，或者本地／國際公眾人物與明星。如繪畫親友，請記得先徵得對方同意喔。</p>
+          </details>
+
+          <details class="card faq-item">
+            <summary data-i18n="q5">收件地址及比賽展覽場地幾時公佈？</summary>
+            <p data-i18n="a5">本網站目前為賽事企劃預覽版。正式的郵寄地址、親身收件點及 2027年3月展覽場地將於稍後公佈。如有任何查詢或場地／贊助合作建議，歡迎直接電郵至 truckdriver@gmail.com。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Banner -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-copy">
+            <span class="badge badge-yellow" data-i18n="contactBadge">查詢・贊助・合作</span>
+            <h2 data-i18n="contactTitle">有任何問題或想加入贊助？</h2>
+            <p data-i18n="contactDesc">歡迎參賽者查詢比賽詳情，亦非常歡迎本地品牌、畫室、食店及場地夥伴聯絡我們，一齊搞好第一屆全港似顏繪大賽！</p>
+          </div>
+          <div class="contact-box">
+            <span class="contact-label" data-i18n="contactEmailLabel">官方聯絡電郵 OFFICIAL EMAIL</span>
+            <a href="mailto:truckdriver@gmail.com" class="contact-email">truckdriver@gmail.com</a>
+            <div class="contact-buttons">
+              <button type="button" class="btn btn-secondary" id="copyEmailBtn" data-i18n="btnCopyEmail">複製電郵地址</button>
+              <a href="mailto:truckdriver@gmail.com?subject=HK%20Caricature%20Competition%202027%20Enquiry" class="btn btn-primary" data-i18n="btnSendEmail">發送電郵 →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong data-i18n="footerTitle">全港似顏繪大賽 2027 · Hong Kong Caricature Competition</strong>
+        <p data-i18n="footerNote">目前頁面為賽事企劃提案（Draft Proposal），暫定 2027年3月舉行，細則及獎項將以最終正式簡章為準。</p>
+      </div>
+      <div class="footer-right">
+        <a href="mailto:truckdriver@gmail.com">truckdriver@gmail.com</a>
+        <span>© 2026–2027 HK Caricature Competition</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

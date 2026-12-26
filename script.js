@@ -33,7 +33,7 @@ const i18n = {
     aboutTitle: '回歸紙筆，向真實的街頭肖像藝術致敬',
     aboutDesc: '似顏繪（Caricature）不只是把人畫像，更是用雙眼發掘一個人的靈魂、性格與可愛之處。本賽事（企劃提案版本）旨於匯聚香港不同年齡層的繪畫好手，在一場零門檻、純手工的藝術派對中切磋交流。',
     pillar1Title: '完全免費參賽',
-    pillar1Body: '不設任何報名費。無論你是剛拿起木顏色的小朋友、中學生，還是熱愛畫人像的插畫師與上班族，都可以免費參加。每人最多可提交 2 份作品。',
+    pillar1Body: '不設任何報名費。無論你是剛拿起木顏色的小朋友、中學生，還是熱愛畫人像的插畫師與上班族，都可以免費參加。每人最多可提交 2 份作品，並可應要求獲發「參賽證書」。',
     pillar1Stamp: 'HK$0 ENTRY FEE',
     pillar2Title: '實體原稿 ＋ 參考相片',
     pillar2Body: '不接受電郵圖檔！所有參賽者必須郵寄或親身遞交實體原稿，並附上一張繪畫對象的清晰印出相片，讓評審同場對比相似度與誇張巧思。',
@@ -44,7 +44,7 @@ const i18n = {
 
     prizesEyebrow: '分組競賽 · GROUPS & PRIZES',
     prizesTitle: '四大組別與擬議豐富獎品',
-    prizesDesc: '按年齡分設三個主組別及跨組別特別賞，各設不同獎項與贊助禮品。以下獎項內容及金額為擬議方案，最終將視乎贊助情況公佈。',
+    prizesDesc: '按年齡分設三個主組別及跨組別特別賞，各設獎盃、獎牌、贊助商禮券及漫畫／畫材禮品（不設現金獎）。以下內容均屬暫定方案，最終將視乎贊助情況公佈。',
     tabOpen: '公開組 Open',
     tabOpenAge: '18歲或以上',
     tabYouth: '青少年組 Youth',
@@ -59,26 +59,26 @@ const i18n = {
     rankMerit: '優異獎 · 5名',
 
     open1Title: '全場公開組總冠軍',
-    open1Amount: 'HK$3,000 + 獎盃',
+    open1Amount: '獎盃 + 豪華贊助禮品',
     open1List: [
-      'Hong Kong Caricature 訂製獎盃及專業證書',
-      'Big Daddy Fried Chicken 禮券（HK$800）',
+      'Hong Kong Caricature 訂製獎盃及得獎證書',
+      'Big Daddy Fried Chicken 餐飲禮券（HK$800）',
       'Zombie Comic Books 限量珍藏簽名漫畫套裝',
-      '專業傳統手繪畫材禮盒（擬議）'
+      '專業傳統手繪畫材禮盒（暫定）'
     ],
     open2Title: '公開組亞軍',
-    open2Amount: 'HK$1,500 + 獎牌',
+    open2Amount: '獎牌 + 精選贊助禮品',
     open2List: [
       '紀念獎牌及獲獎證書',
-      'Big Daddy Fried Chicken 禮券（HK$500）',
+      'Big Daddy Fried Chicken 餐飲禮券（HK$500）',
       'Zombie Comic Books 精選漫畫套裝',
       '精選馬克筆或水彩畫具包'
     ],
     open3Title: '公開組季軍',
-    open3Amount: 'HK$800 + 獎牌',
+    open3Amount: '獎牌 + 贊助禮品',
     open3List: [
       '紀念獎牌及獲獎證書',
-      'Big Daddy Fried Chicken 禮券（HK$300）',
+      'Big Daddy Fried Chicken 餐飲禮券（HK$300）',
       'Zombie Comic Books 精選漫畫書冊'
     ],
     open4Title: '公開組優異獎',
@@ -90,25 +90,25 @@ const i18n = {
     ],
 
     youth1Title: '青少年組冠軍',
-    youth1Amount: 'HK$1,500 + 獎盃',
+    youth1Amount: '獎盃 + 豪華贊助禮品',
     youth1List: [
       'Hong Kong Caricature 訂製獎盃及證書',
-      'Big Daddy Fried Chicken 禮券（HK$600）',
+      'Big Daddy Fried Chicken 餐飲禮券（HK$600）',
       'Zombie Comic Books 珍藏漫畫套裝',
-      '高階酒精馬克筆套裝（擬議）'
+      '高階酒精馬克筆套裝（暫定）'
     ],
     youth2Title: '青少年組亞軍',
-    youth2Amount: 'HK$800 + 獎牌',
+    youth2Amount: '獎牌 + 精選贊助禮品',
     youth2List: [
       '紀念獎牌及獲獎證書',
-      'Big Daddy Fried Chicken 禮券（HK$400）',
+      'Big Daddy Fried Chicken 餐飲禮券（HK$400）',
       'Zombie Comic Books 精選漫畫'
     ],
     youth3Title: '青少年組季軍',
-    youth3Amount: 'HK$500 + 獎牌',
+    youth3Amount: '獎牌 + 贊助禮品',
     youth3List: [
       '紀念獎牌及獲獎證書',
-      'Big Daddy Fried Chicken 禮券（HK$200）',
+      'Big Daddy Fried Chicken 餐飲禮券（HK$200）',
       'Zombie Comic Books 精選漫畫'
     ],
     youth4Title: '青少年組優異獎',
@@ -163,7 +163,9 @@ const i18n = {
     sp4Title: 'Zombie 狂人風格大獎',
     sp4Amount: '限量漫畫禮盒',
     sp4Desc: '頒予線條張力最強、黑色幽默或美漫街頭氣場爆棚的個性似顏繪作品。',
-    prizeDisclaimer: '※ 註：以上現金獎金額與禮品配置為建議方案（Proposal），將隨新贊助商加盟而進一步加碼，詳情將於正式簡章公佈。',
+    certTitle: '每位參賽者均可索取「參賽證書」',
+    certDesc: '無論是否獲獎，只要成功遞交合資格實體作品，均可於報名標籤勾選或電郵 truckdriver@gmail.com 提出申請，免費獲發參賽證書以茲鼓勵。',
+    prizeDisclaimer: '※ 註：本賽事不設現金獎，所有獎項均為獎盃、獎牌、證書及贊助商禮品／禮券。以上內容屬暫定方案，將隨新贊助商加盟而進一步豐富，詳情以最終正式簡章為準。',
 
     rulesEyebrow: '參賽須知 · RULES & GUIDELINES',
     rulesTitle: '如何準備你的實體參賽作品？',
@@ -223,6 +225,7 @@ const i18n = {
     fSubject: '繪畫對象簡介（例如：家人／朋友／自畫像／演員）',
     chk1: '我確認作品為 100% 傳統手繪原稿，絕無數碼繪圖或 AI 成分。',
     chk2: '我已準備清晰的繪畫對象參考相片，並會隨原稿一併遞交。',
+    chkCert: '我希望應要求獲發「參賽證書」（Certificate of Participation）。',
     chk3: '我希望於展覽後取回原稿（自備回郵或親身領取）。',
     btnGenerate: '更新遞交標籤預覽',
     btnPrint: '列印標籤 Print',
@@ -249,7 +252,7 @@ const i18n = {
     sponDesc3: '熱愛漫畫與手繪張力的同路人！贊助限量漫畫套裝及「狂人風格大獎」。',
     sponNewTitle: '歡迎新贊助商加盟！',
     sponRoleNew: 'New Sponsors Welcomed',
-    sponDescNew: '不論是畫具、餐券、場地、現金獎或限量周邊，我們非常歡迎任何形式的支持與合作，讓今屆大賽更豐富！',
+    sponDescNew: '不論是畫具、餐券、場地、漫畫書或限量周邊，我們非常歡迎任何形式的支持與合作，讓今屆大賽更豐富！',
     sponNewBtn: '聯絡成為贊助商',
 
     faqEyebrow: '常見問題 · FAQ',
@@ -262,6 +265,8 @@ const i18n = {
     a3: '必須附上實體相片。評審需要將你的原稿與對象的相片並列比較「神似度」及誇張處理，因此請將清晰相片印出（建議 4R 尺寸，普通彩色打印亦可），用萬字夾隨原稿附上。',
     q4: '應該畫什麼人？可以畫明星或自己嗎？',
     a4: '自由發揮！可以畫家人、朋友、同事、自畫像，或者本地／國際公眾人物與明星。如繪畫親友，請記得先徵得對方同意喔。',
+    qCert: '會有現金獎或參賽證書嗎？',
+    aCert: '本賽事不設現金獎，各組得獎者將獲頒獎盃／獎牌、得獎證書及贊助商禮品與禮券。另外，每位合資格參賽者均可應要求獲發「參賽證書」（可於遞交標籤勾選，或電郵 truckdriver@gmail.com 申請）。',
     q5: '收件地址及比賽展覽場地幾時公佈？',
     a5: '本網站目前為暫定預覽版。正式的郵寄地址、親身收件點及展覽場地將於稍後公佈（暫定截稿日期：2027年3月31日）。如有任何查詢或場地／贊助合作建議，歡迎直接電郵至 truckdriver@gmail.com。',
 
@@ -308,7 +313,7 @@ const i18n = {
     aboutTitle: 'Back to pen and paper — celebrating true street portrait art',
     aboutDesc: 'Caricature is more than drawing a face; it is spotting someone’s spirit, quirks, and charm. This proposed Hong Kong competition brings together artists of all ages for a zero-fee, purely analog celebration of hand-drawn portraiture.',
     pillar1Title: '100% Free to Enter',
-    pillar1Body: 'No entry fee whatsoever. Whether you are a kid with colored pencils, a high school doodler, or a seasoned illustrator, you are welcome to enter. Up to 2 entries per person.',
+    pillar1Body: 'No entry fee whatsoever. Whether you are a kid with colored pencils, a high school doodler, or a seasoned illustrator, you are welcome to enter. Up to 2 entries per person, and every participant can request a Certificate of Participation.',
     pillar1Stamp: 'HK$0 ENTRY FEE',
     pillar2Title: 'Physical Copy + Photo',
     pillar2Body: 'No emailed scans! Entrants must mail or drop off the physical original artwork along with a clear printed photo of the subject so judges can compare likeness side by side.',
@@ -319,7 +324,7 @@ const i18n = {
 
     prizesEyebrow: 'GROUPS & PRIZES · 分組競賽',
     prizesTitle: 'Four competition categories & proposed prize pools',
-    prizesDesc: 'Three age-based main groups plus cross-category special awards, each with tailored sponsor prizes. All cash amounts and items below are proposed drafts pending final sponsorship confirmation.',
+    prizesDesc: 'Three age-based main groups plus cross-category special awards featuring trophies, medals, certificates, sponsor vouchers, and comic/art prizes (no cash prizes). All details below are tentative pending final sponsorship confirmation.',
     tabOpen: 'Open Group',
     tabOpenAge: 'Ages 18+',
     tabYouth: 'Youth Group',
@@ -334,26 +339,26 @@ const i18n = {
     rankMerit: 'Merit · 5 Winners',
 
     open1Title: 'Open Group Grand Champion',
-    open1Amount: 'HK$3,000 + Trophy',
+    open1Amount: 'Trophy + Grand Sponsor Pack',
     open1List: [
       'Custom Hong Kong Caricature trophy & certificate',
-      'Big Daddy Fried Chicken vouchers (HK$800)',
+      'Big Daddy Fried Chicken dining vouchers (HK$800)',
       'Zombie Comic Books limited signed collector set',
-      'Pro traditional art supply box (proposed)'
+      'Pro traditional art supply box (tentative)'
     ],
     open2Title: 'Open Group 1st Runner-Up',
-    open2Amount: 'HK$1,500 + Medal',
+    open2Amount: 'Medal + Curated Sponsor Pack',
     open2List: [
       'Commemorative medal & certificate',
-      'Big Daddy Fried Chicken vouchers (HK$500)',
+      'Big Daddy Fried Chicken dining vouchers (HK$500)',
       'Zombie Comic Books curated comic bundle',
       'Marker or watercolor travel kit'
     ],
     open3Title: 'Open Group 2nd Runner-Up',
-    open3Amount: 'HK$800 + Medal',
+    open3Amount: 'Medal + Sponsor Pack',
     open3List: [
       'Commemorative medal & certificate',
-      'Big Daddy Fried Chicken vouchers (HK$300)',
+      'Big Daddy Fried Chicken dining vouchers (HK$300)',
       'Zombie Comic Books graphic novel picks'
     ],
     open4Title: 'Open Group Merit Awards',
@@ -365,25 +370,25 @@ const i18n = {
     ],
 
     youth1Title: 'Youth Group Champion',
-    youth1Amount: 'HK$1,500 + Trophy',
+    youth1Amount: 'Trophy + Grand Sponsor Pack',
     youth1List: [
       'Custom Hong Kong Caricature trophy & certificate',
-      'Big Daddy Fried Chicken vouchers (HK$600)',
+      'Big Daddy Fried Chicken dining vouchers (HK$600)',
       'Zombie Comic Books collector comic set',
-      'Alcohol marker studio set (proposed)'
+      'Alcohol marker studio set (tentative)'
     ],
     youth2Title: 'Youth Group 1st Runner-Up',
-    youth2Amount: 'HK$800 + Medal',
+    youth2Amount: 'Medal + Curated Sponsor Pack',
     youth2List: [
       'Commemorative medal & certificate',
-      'Big Daddy Fried Chicken vouchers (HK$400)',
+      'Big Daddy Fried Chicken dining vouchers (HK$400)',
       'Zombie Comic Books selected comics'
     ],
     youth3Title: 'Youth Group 2nd Runner-Up',
-    youth3Amount: 'HK$500 + Medal',
+    youth3Amount: 'Medal + Sponsor Pack',
     youth3List: [
       'Commemorative medal & certificate',
-      'Big Daddy Fried Chicken vouchers (HK$200)',
+      'Big Daddy Fried Chicken dining vouchers (HK$200)',
       'Zombie Comic Books selected comics'
     ],
     youth4Title: 'Youth Group Merit Awards',
@@ -438,7 +443,9 @@ const i18n = {
     sp4Title: 'Zombie Comic Style Award',
     sp4Amount: 'Limited Comic Box',
     sp4Desc: 'Awarded for killer linework, dark humor, or unmistakable indie-comic swagger.',
-    prizeDisclaimer: '* Note: Cash prizes and gift bundles above are draft proposals and may grow as additional sponsors join. Final details will be published in the official rules.',
+    certTitle: 'Certificate of Participation available upon request',
+    certDesc: 'Every eligible entrant — whether awarded a prize or not — can receive a Certificate of Participation for free upon request. Simply tick the box on your entry slip or email truckdriver@gmail.com.',
+    prizeDisclaimer: '* Note: There is no cash prize. All awards consist of trophies, medals, certificates, and sponsor prizes/vouchers. Details above are tentative and may grow as additional sponsors join.',
 
     rulesEyebrow: 'RULES & GUIDELINES · 參賽須知',
     rulesTitle: 'How to prepare your physical submission',
@@ -498,6 +505,7 @@ const i18n = {
     fSubject: 'About the Subject (e.g., family, friend, self-portrait, actor)',
     chk1: 'I confirm this is a 100% traditional hand-drawn original with zero digital or AI work.',
     chk2: 'I have prepared a clear printed photo of the subject to include with my artwork.',
+    chkCert: 'I would like to request a Certificate of Participation.',
     chk3: 'I would like to retrieve my original after the exhibition (pick-up or return postage).',
     btnGenerate: 'Update Slip Preview',
     btnPrint: 'Print Slip',
@@ -524,7 +532,7 @@ const i18n = {
     sponDesc3: 'Fellow lovers of bold ink and wild humor! Sponsoring comic book bundles and the Zombie Comic Style Award.',
     sponNewTitle: 'New Sponsors Welcome!',
     sponRoleNew: '歡迎新贊助商加盟',
-    sponDescNew: 'Art supplies, food vouchers, exhibition space, cash prizes, or cool merch — every kind of support helps make this inaugural contest unforgettable.',
+    sponDescNew: 'Art supplies, food vouchers, exhibition space, comic books, or cool merch — every kind of support helps make this inaugural contest unforgettable.',
     sponNewBtn: 'Become a Sponsor',
 
     faqEyebrow: 'FAQ · 常見問題',
@@ -537,6 +545,8 @@ const i18n = {
     a3: 'Yes, a physical printed photo is mandatory. Judges compare your drawing side by side with the photo for likeness and exaggeration. A standard 4R print or regular color paper printout clipped to your entry works great.',
     q4: 'Who can I draw? Celebrities or myself?',
     a4: 'Anyone! Family, friends, coworkers, self-portraits, or public figures and movie stars. If you draw a friend or family member, just make sure you have their okay first.',
+    qCert: 'Is there a cash prize or a Certificate of Participation?',
+    aCert: 'There is no cash prize — winners receive trophies or medals, certificates, and sponsor gifts/vouchers. Every eligible participant can also obtain a Certificate of Participation upon request (tick the box on your entry slip or email truckdriver@gmail.com).',
     q5: 'When will the drop-off address and exhibition venue be announced?',
     a5: 'This site is a tentative preview only. Exact drop-off points, mailing address, and exhibition venue will be announced soon (tentative deadline: 31 March 2027). For enquiries or venue/sponsor offers, email truckdriver@gmail.com.',
 
@@ -669,6 +679,7 @@ function updateSlipPreview(regenRef = false) {
   const subject = document.getElementById('subjectDesc').value.trim();
   const chkTrad = document.getElementById('chkTraditional').checked;
   const chkPhoto = document.getElementById('chkPhoto').checked;
+  const chkCert = document.getElementById('chkCert').checked;
   const chkReturn = document.getElementById('chkReturn').checked;
 
   const blank = '＿＿＿＿＿＿＿＿＿';
@@ -683,6 +694,7 @@ function updateSlipPreview(regenRef = false) {
   const isZh = currentLang === 'zh';
   document.getElementById('pvChkTrad').textContent = `${chkTrad ? '☑' : '☐'} ${isZh ? '100% 傳統手繪原稿' : '100% Traditional Original'}`;
   document.getElementById('pvChkPhoto').textContent = `${chkPhoto ? '☑' : '☐'} ${isZh ? '已附清晰參考相片' : 'Reference Photo Attached'}`;
+  document.getElementById('pvChkCert').textContent = `${chkCert ? '☑' : '☐'} ${isZh ? '索取參賽證書' : 'Request Participation Certificate'}`;
   document.getElementById('pvChkReturn').textContent = `${chkReturn ? '☑' : '☐'} ${isZh ? '展後取回原稿' : 'Request Artwork Return'}`;
 
   if (regenRef) {

@@ -253,6 +253,8 @@ a {
   align-items: center;
   justify-content: center;
   gap: 0.45rem;
+  padding: 0.68rem 1.2rem;
+  font-size: 0.94rem;
   font-family: inherit;
   font-weight: 900;
   border: 2.5px solid var(--ink);
@@ -741,6 +743,34 @@ a {
 }
 
 .prize-note {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+}
+
+.cert-callout {
+  margin-top: 1.5rem;
+  padding: 1.15rem 1.4rem;
+  background: var(--teal-soft);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.95rem;
+}
+
+.cert-icon {
+  font-size: 1.85rem;
+  line-height: 1.1;
+  flex-shrink: 0;
+}
+
+.cert-copy strong {
+  display: block;
+  font-size: 1.05rem;
+  font-weight: 900;
+  margin-bottom: 0.2rem;
+}
+
+.cert-copy p {
   margin: 0;
   font-size: 0.92rem;
   color: var(--ink-soft);

@@ -4,6 +4,8 @@
 
 const i18n = {
   zh: {
+    tentativeTag: '⚠ 暫定 · TENTATIVE',
+    tentativeText: '本網站所有日期、賽制、獎項、贊助及細則均屬暫定（Tentative Only），一切以最終正式公佈為準。暫定截稿日期：2027年3月31日。',
     brandTitle: '全港似顏繪大賽',
     brandSub: 'HK CARICATURE 2027',
     navAbout: '簡介',
@@ -14,7 +16,7 @@ const i18n = {
     navContact: '聯絡',
     navSlipBtn: '遞交標籤',
 
-    heroBadgeDate: '2027年3月（擬議）',
+    heroBadgeDate: '截稿日期：2027年3月31日（暫定）',
     heroBadgeFree: '免費參賽',
     heroBadgeMedium: '只限傳統手繪',
     heroTitleMain: '全港似顏繪大賽',
@@ -187,22 +189,22 @@ const i18n = {
     crit3: '傳統手繪技巧 Craft & Medium',
     crit4: '整體創意與張力 Originality',
 
-    timeEyebrow: '擬議日程 · PROPOSED SCHEDULE',
-    timeTitle: '2027年 3月賽事時間表',
+    timeEyebrow: '暫定日程 · TENTATIVE SCHEDULE',
+    timeTitle: '2027年暫定賽事時間表',
     timeDesc: '所有日期及收件地點均為暫定企劃，落實後將於本網站及聯絡電郵公佈。',
     t1Date: '2027年1月中',
     t1Title: '正式啟動徵件',
     t1Desc: '公佈實體收件點（香港／九龍／新界合作點）及郵寄地址，正式接受投稿。',
-    t2Date: '2027年3月1日',
+    t2Date: '2027年3月15日',
     t2Title: '最後兩星期衝刺',
     t2Desc: '公開最後贊助商名單及最終獎品清單，提醒參賽者準備參考相片與硬卡紙寄送。',
-    t3Date: '2027年3月15日',
+    t3Date: '2027年3月31日',
     t3Title: '實體截稿日期',
     t3Desc: '郵寄作品以郵戳日期為準；親身遞交請於指定收件點營業時間內完成。',
-    t4Date: '2027年3月20日',
+    t4Date: '2027年4月10日（暫定）',
     t4Title: '評審日',
     t4Desc: '評審團將所有原稿與附帶相片並列評選，選出各組得獎者及特別賞。',
-    t5Date: '2027年3月27–28日',
+    t5Date: '2027年4月17–18日（暫定）',
     t5Title: '入圍展覽及頒獎典禮',
     t5Desc: '舉辦現場似顏繪交流展覽、頒獎禮及贊助商互動攤位（地點待定）。',
 
@@ -261,7 +263,7 @@ const i18n = {
     q4: '應該畫什麼人？可以畫明星或自己嗎？',
     a4: '自由發揮！可以畫家人、朋友、同事、自畫像，或者本地／國際公眾人物與明星。如繪畫親友，請記得先徵得對方同意喔。',
     q5: '收件地址及比賽展覽場地幾時公佈？',
-    a5: '本網站目前為賽事企劃預覽版。正式的郵寄地址、親身收件點及 2027年3月展覽場地將於稍後公佈。如有任何查詢或場地／贊助合作建議，歡迎直接電郵至 truckdriver@gmail.com。',
+    a5: '本網站目前為暫定預覽版。正式的郵寄地址、親身收件點及展覽場地將於稍後公佈（暫定截稿日期：2027年3月31日）。如有任何查詢或場地／贊助合作建議，歡迎直接電郵至 truckdriver@gmail.com。',
 
     contactBadge: '查詢・贊助・合作',
     contactTitle: '有任何問題或想加入贊助？',
@@ -271,12 +273,14 @@ const i18n = {
     btnSendEmail: '發送電郵 →',
 
     footerTitle: '全港似顏繪大賽 2027 · Hong Kong Caricature Competition',
-    footerNote: '目前頁面為賽事企劃提案（Draft Proposal），暫定 2027年3月舉行，細則及獎項將以最終正式簡章為準。',
+    footerNote: '本頁面所有資料均屬暫定（Tentative Only），暫定截稿日期為 2027年3月31日，細則及獎項將以最終正式簡章為準。',
     toastCopied: '已複製 truckdriver@gmail.com！',
     toastSlipUpdated: '遞交標籤已更新，可以直接列印！'
   },
 
   en: {
+    tentativeTag: '⚠ TENTATIVE ONLY',
+    tentativeText: 'All dates, rules, prizes, sponsors, and details on this website are TENTATIVE ONLY and subject to change pending final announcement. Tentative submission deadline: 31 March 2027.',
     brandTitle: 'HK Caricature 2027',
     brandSub: '全港似顏繪大賽',
     navAbout: 'About',
@@ -287,7 +291,7 @@ const i18n = {
     navContact: 'Contact',
     navSlipBtn: 'Entry Slip',
 
-    heroBadgeDate: 'March 2027 (Proposed)',
+    heroBadgeDate: 'Deadline: 31 Mar 2027 (Tentative)',
     heroBadgeFree: 'Free Entry',
     heroBadgeMedium: 'Traditional Only',
     heroTitleMain: 'Hong Kong Caricature Competition',
@@ -460,22 +464,22 @@ const i18n = {
     crit3: 'Traditional Craft & Medium',
     crit4: 'Originality & Visual Impact',
 
-    timeEyebrow: 'PROPOSED SCHEDULE · 擬議日程',
-    timeTitle: 'March 2027 Competition Timeline',
-    timeDesc: 'Dates and drop-off points below are proposed drafts. Confirmed venues will be announced on this site and via email.',
+    timeEyebrow: 'TENTATIVE SCHEDULE · 暫定日程',
+    timeTitle: '2027 Tentative Competition Timeline',
+    timeDesc: 'All dates, venues, and drop-off points below are tentative only and subject to final confirmation.',
     t1Date: 'Mid-Jan 2027',
     t1Title: 'Call for Entries Opens',
     t1Desc: 'Official drop-off spots across HK Island, Kowloon & New Territories plus mailing address announced.',
-    t2Date: '1 Mar 2027',
+    t2Date: '15 Mar 2027',
     t2Title: 'Final Two-Week Push',
     t2Desc: 'Final sponsor roster and confirmed prize list unveiled. Last chance to print photos and mail entries.',
-    t3Date: '15 Mar 2027',
+    t3Date: '31 Mar 2027',
     t3Title: 'Submission Deadline',
     t3Desc: 'Postmark deadline for mailed originals; in-person drop-offs accepted until closing hours.',
-    t4Date: '20 Mar 2027',
+    t4Date: '10 Apr 2027 (Tentative)',
     t4Title: 'Judging Day',
     t4Desc: 'Judges lay every physical caricature right next to its subject photo to select winners & special awards.',
-    t5Date: '27–28 Mar 2027',
+    t5Date: '17–18 Apr 2027 (Tentative)',
     t5Title: 'Exhibition & Awards Ceremony',
     t5Desc: 'Live finalist gallery show, prize presentation, and sponsor showcase in Hong Kong (venue TBA).',
 
@@ -534,7 +538,7 @@ const i18n = {
     q4: 'Who can I draw? Celebrities or myself?',
     a4: 'Anyone! Family, friends, coworkers, self-portraits, or public figures and movie stars. If you draw a friend or family member, just make sure you have their okay first.',
     q5: 'When will the drop-off address and exhibition venue be announced?',
-    a5: 'This site is a draft proposal for the March 2027 event. Exact drop-off points, mailing address, and exhibition venue will be announced soon. For enquiries or venue/sponsor offers, email truckdriver@gmail.com.',
+    a5: 'This site is a tentative preview only. Exact drop-off points, mailing address, and exhibition venue will be announced soon (tentative deadline: 31 March 2027). For enquiries or venue/sponsor offers, email truckdriver@gmail.com.',
 
     contactBadge: 'Enquiries · Sponsors · Collabs',
     contactTitle: 'Questions or want to sponsor prizes?',
@@ -544,7 +548,7 @@ const i18n = {
     btnSendEmail: 'Send Email →',
 
     footerTitle: 'Hong Kong Caricature Competition 2027 · 全港似顏繪大賽',
-    footerNote: 'Draft proposal webpage for the proposed March 2027 event. Dates, venue, and prize tiers are subject to final announcement.',
+    footerNote: 'Everything on this page is tentative only. Tentative submission deadline: 31 March 2027. Dates, venue, and prize tiers are subject to final announcement.',
     toastCopied: 'Copied truckdriver@gmail.com!',
     toastSlipUpdated: 'Entry slip updated — ready to print!'
   }

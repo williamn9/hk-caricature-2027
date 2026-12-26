@@ -62,6 +62,59 @@ a {
   margin-inline: auto;
 }
 
+/* ---------- Prominent Tentative Notice Banner ---------- */
+.tentative-banner {
+  background: repeating-linear-gradient(
+    -45deg,
+    #ffd13b,
+    #ffd13b 16px,
+    #ffe070 16px,
+    #ffe070 32px
+  );
+  color: var(--ink);
+  border-bottom: 3.5px solid var(--ink);
+  padding: 0.72rem 0;
+  position: relative;
+  z-index: 110;
+}
+
+.tentative-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.tentative-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.24rem 0.7rem;
+  background: var(--red);
+  color: #fff;
+  border: 2.5px solid var(--ink);
+  border-radius: 6px;
+  box-shadow: 2px 2px 0 var(--ink);
+  font-size: 0.8rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+.tentative-text {
+  margin: 0;
+  font-size: 0.94rem;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.tentative-text strong {
+  text-decoration: underline;
+  text-decoration-thickness: 2.5px;
+  text-underline-offset: 2px;
+}
+
 /* ---------- Header / Nav ---------- */
 .site-header {
   position: sticky;
@@ -1351,7 +1404,7 @@ a {
   .nav-links {
     display: none;
     position: absolute;
-    top: 72px;
+    top: 100%;
     left: 0;
     right: 0;
     flex-direction: column;

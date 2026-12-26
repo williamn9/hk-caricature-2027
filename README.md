@@ -1,6 +1,6 @@
 # 全港似顏繪大賽 2027 | Hong Kong Caricature Competition 2027
 
-Draft proposal webpage for **全港似顏繪大賽 2027** (March 2027, proposed).
+Tentative preview webpage for **全港似顏繪大賽 2027** (tentative submission deadline: **31 March 2027**).
 
 - Free entry (`HK$0`)
 - Physical original submissions only + mandatory reference photo
